@@ -7,7 +7,7 @@ calcular el valor aproximado de cualquier función .
 
 ```scala
 
-//Primero se crea una funcion llamada integracion que recibe 3 parametros
+//Primero se define una funcion llamada integracion que recibe 3 parametros
 def integracion(f:Double => Double,a:Double,b:Double): Double = {
 
   val x:Double = (a + b) / 2
